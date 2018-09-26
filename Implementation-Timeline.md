@@ -1,3 +1,5 @@
+NOT FINISHED - Edit once have clear idea of what I'll be making soon
+
 **Day 1:** Setup all necessary Node modules, including getting webpack up and running and Foo.js installed. Write a basic entry file and the bare bones of all 3 scripts outlined above. Learn the basics of Foo.js. Goals for the day:
 
 Get a green bundle with Browserify
@@ -20,4 +22,3 @@ Create controls for game speed, stop, start, reset, and shape type
 Have a styled HTML Baz, nice looking controls and title
 If time: include buttons on the side to toggle the color scheme of the cells
 
-NOT FINISHED - Edit once have clear idea of what I'll be making soon
